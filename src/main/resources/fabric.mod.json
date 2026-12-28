@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "olivietort",
+  "version": "${version}",
+  "name": "olivieTort",
+  "description": "Lightweight client-side practice HUD with FPS and player coordinates.",
+  "authors": ["olivieTort"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.olivietort.OlivieTortClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": ">=0.169.4"
+  }
+}
